@@ -26,12 +26,12 @@ Generator pillow block UCP, UCF 4-bolt, dan UCFL 2-bolt (FYH) - 88 unit, satu sh
 
 1. Tutup SketchUp.
 2. Extension Manager > Install Extension -> pilih `dist/chiisa_pillowblock_v0.13.0.rbz`.
-3. Atau salin manual: `chiisa_pillowblock.rbz` dan folder `chiisa_pillowblock/` ke `%APPDATA%\SketchUp\SketchUp 20XX\SketchUp\Plugins\`.
+3. Atau salin manual: `chiisa_pillowblock.rb` dan folder `chiisa_pillowblock/` ke `%APPDATA%\SketchUp\SketchUp 20XX\SketchUp\Plugins\`.
 
 ## Struktur
 
 ```text
-chiisa_pillowblock.rb        # loader extension
+chiisa_pillowblock.rb           # loader extension
 chiisa_pillowblock/          # modul plugin + ikon
 _test/                     # uji headless (tanpa SketchUp)
 dist/                      # riwayat rbz
